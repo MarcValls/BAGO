@@ -1,5 +1,11 @@
 # BAGO — plano de control de IA local
 
+> **Alcance de este repositorio · 11/12/2026**
+>
+> Este repositorio documenta la línea local BAGO 4.x. La presentación actual de **ALIFE Memories y BAGO5** está en [alifememories.com](https://alifememories.com/) y su distribución pública en [bago5-public](https://github.com/MarcValls/bago5-public).
+>
+> Las versiones, instaladores y evidencias que siguen pertenecen a la línea descrita aquí; no acreditan el estado de ALIFE ni el de las distribuciones actuales de BAGO5. Se conservan el código, los contratos y el historial de este proyecto.
+
 **BAGO** es un kernel/plano de control para sistemas de IA locales y gobernados. Mantiene sesión, contexto, permisos, capacidades, proveedores, ejecución y evidencia como estado explícito; los modelos permanecen como motores intercambiables y no como fuente de autoridad.
 
 <!-- BAGO:README_TRUTH:START -->
